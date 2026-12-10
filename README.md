@@ -135,3 +135,8 @@ portfolio_optimizer/
 ## Disclaimer
 
 Educational project, not investment advice.
+
+## Tests
+
+    pip install pytest
+    python -m pytest tests -q
